@@ -29,7 +29,7 @@
   <span class="lang-switch"><a href="privacy.html">Türkçe sürüm →</a></span>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 3 November 2026</p>
+  <p class="updated">Last updated: 11 November 2026</p>
 
   <p>
     Sift is an iOS app that saves the content you come across on Instagram and X,
@@ -97,16 +97,19 @@
     your password.
   </p>
   <p>
-    Until you sign in, <strong>none of your content leaves your device</strong>:
-    without signing in nothing syncs, and your archive stays local. Sync
-    begins the moment you sign in with Apple or Google, and everything saved up
-    to that point moves into your account.
+    Until you sign in, <strong>your archive is not stored in any account and
+    nothing syncs</strong>; it stays on your device. There is one exception,
+    with or without an account: on a device that cannot run on-device AI, the
+    caption of a post you save is sent for cloud categorizing (see
+    <em>AI processing</em> below). Sync begins the moment you sign in with
+    Apple or Google, and everything saved up to that point moves into your
+    account.
   </p>
 
   <h3>Technical data</h3>
   <p>
     The app has no server of its own: your device talks only to Google Firebase
-    (authentication, sync and, where needed, cloud AI) and to the address of the
+    (authentication, sync, analytics, crash reports and, where needed, cloud AI) and to the address of the
     link you saved — for X posts, X's embed services and image servers. We do not collect advertising identifiers and do not track
     you across apps or sites.
   </p>
@@ -134,6 +137,19 @@
     off.
   </p>
 
+  <h3>Crash reports</h3>
+  <p>
+    If the app crashes, or fails at one of a small fixed set of operations such
+    as saving, a technical report is sent to us through Google Firebase
+    Crashlytics. It contains where in the code the failure happened, the type
+    and code of the error, and the device model and iOS and app versions.
+    <strong>Nothing you save is in it — no captions, links or notes</strong>;
+    error details that could contain a link are removed before the report is
+    made. Reports are not tied to your account. Crash reporting is on by
+    default and has its own switch, <em>Send crash reports</em>, in
+    <em>Profile &rarr; Privacy</em>.
+  </p>
+
   <h3>Purchase state</h3>
   <p>
     The app includes RevenueCat's SDK for paid features we intend to offer
@@ -154,6 +170,7 @@
       come from the app).</li>
     <li>To measure anonymously which screens and features get used, so we can
       decide what to build next.</li>
+    <li>To find and fix crashes and failures.</li>
   </ul>
   <p>
     We do not sell your data, do not share it for advertising, and do not allow
@@ -174,9 +191,10 @@
       withdrawal does not affect processing already carried out.</li>
     <li><strong>Legitimate interests</strong> — protecting the service from
       abuse (verifying that requests really come from the app), measuring how
-      accurate the classification is, and measuring anonymously how the app is
-      used. You can object to that last one at any time by switching analytics
-      off in <em>Profile &rarr; Privacy</em>.</li>
+      accurate the classification is, measuring anonymously how the app is
+      used, and finding and fixing crashes. You can object to those last two at
+      any time by switching analytics or crash reports off in
+      <em>Profile &rarr; Privacy</em>.</li>
     <li><strong>Legal obligation</strong> — where the law expressly requires
       it.</li>
   </ul>
@@ -190,8 +208,11 @@
   <p>
     Those transfers take place under the standard contractual clauses and data
     processing terms of the providers concerned. If you would rather your data
-    did not travel abroad: used without signing in, nothing you save leaves your
-    device, and analytics can be switched off in <em>Profile &rarr; Privacy</em>.
+    did not travel abroad: used without signing in, your archive is not synced
+    anywhere, and analytics and crash reports can be switched off in
+    <em>Profile &rarr; Privacy</em>. The caption sent for cloud categorizing on
+    devices without on-device AI (see <em>AI processing</em>) is the one thing
+    this does not cover.
   </p>
 
   <h2>Security</h2>

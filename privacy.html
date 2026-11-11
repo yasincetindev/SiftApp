@@ -29,7 +29,7 @@
   <span class="lang-switch"><a href="privacy.en.html">English version →</a></span>
 
   <h1>Gizlilik Politikası</h1>
-  <p class="updated">Son güncelleme: 3 Kasım 2026</p>
+  <p class="updated">Son güncelleme: 11 Kasım 2026</p>
 
   <p>
     Sift, Instagram'da ve X'te denk geldiğin içerikleri kaydeden, düzenleyen ve sana
@@ -98,8 +98,11 @@
     zaman şifreni görmez veya saklamaz.
   </p>
   <p>
-    Giriş yapmadığın sürece <strong>hiçbir içeriğin cihazından çıkmaz</strong>:
-    giriş yapmadan eşitleme çalışmaz, arşivin yalnızca cihazında durur.
+    Giriş yapmadığın sürece <strong>arşivin hiçbir hesapta saklanmaz ve
+    eşitleme çalışmaz</strong>; yalnızca cihazında durur. Hesabın olsun ya da
+    olmasın tek bir istisna vardır: cihazın cihaz içi yapay zekâyı
+    çalıştıramıyorsa, kaydettiğin gönderinin açıklama metni kategorilendirme
+    için buluta gönderilir (aşağıda <em>Yapay zekâ ile işleme</em> bölümüne bak).
     Eşitleme, Apple veya Google ile giriş yaptığın anda devreye girer ve o ana
     kadar cihazında biriken içerikler de hesabına taşınır.
   </p>
@@ -107,7 +110,8 @@
   <h3>Teknik veriler</h3>
   <p>
     Uygulamanın kendi sunucusu yoktur: cihazın yalnızca Google Firebase ile
-    (kimlik doğrulama, eşitleme ve gerektiğinde bulut yapay zekâ) ve
+    (kimlik doğrulama, eşitleme, analitik, çökme raporları ve gerektiğinde
+    bulut yapay zekâ) ve
     kaydettiğin bağlantının kendi adresiyle konuşur; X gönderilerinde bu
     adres X'in gömme servisleri ve görsel sunucularıdır. Reklam kimliği
     toplamıyor, cihazlar arası reklam takibi yapmıyoruz.
@@ -138,6 +142,19 @@
     toplama durur.
   </p>
 
+  <h3>Çökme raporları</h3>
+  <p>
+    Uygulama çökerse ya da kaydetme gibi önceden belirlenmiş birkaç işlemden
+    biri başarısız olursa, Google Firebase Crashlytics üzerinden bize teknik
+    bir rapor gönderilir. Raporda hatanın kodun neresinde oluştuğu, hatanın
+    türü ve kodu, cihaz modeli ile iOS ve uygulama sürümü bulunur.
+    <strong>Kaydettiklerin bu raporda yer almaz — açıklama metni, bağlantı ya
+    da not yoktur</strong>; bağlantı içerebilecek hata ayrıntıları rapor
+    oluşturulmadan önce atılır. Raporlar hesabınla ilişkilendirilmez. Çökme
+    raporları varsayılan olarak açıktır ve <em>Profil → Gizlilik</em>'te
+    <em>Çökme raporları gönder</em> adında kendi anahtarı vardır.
+  </p>
+
   <h3>Satın alma durumu</h3>
   <p>
     Uygulama, ileride sunulacak ücretli özellikler için RevenueCat'in
@@ -159,6 +176,7 @@
       uygulamadan geldiğini doğrulamak).</li>
     <li>Hangi ekranların ve özelliklerin kullanıldığını anonim olarak ölçmek,
       sırada ne yapılacağına karar verebilmek için.</li>
+    <li>Çökmeleri ve hataları bulup düzeltmek.</li>
   </ul>
   <p>
     Verilerini satmıyoruz, reklam amacıyla paylaşmıyoruz ve senin dışında
@@ -179,9 +197,10 @@
       geçmişteki işlemleri etkilemez.</li>
     <li><strong>Meşru menfaat</strong> — hizmeti kötüye kullanıma karşı korumak
       (isteklerin gerçekten uygulamadan geldiğini doğrulamak), sınıflandırmanın
-      isabetini ölçmek ve uygulamanın nasıl kullanıldığını anonim olarak
-      ölçmek. Analitiği <em>Profil → Gizlilik</em>'ten kapatarak bu işlemeye
-      istediğin an itiraz edebilirsin.</li>
+      isabetini ölçmek, uygulamanın nasıl kullanıldığını anonim olarak
+      ölçmek ve çökmeleri bulup düzeltmek. Analitiği ya da çökme raporlarını
+      <em>Profil → Gizlilik</em>'ten kapatarak son iki işlemeye istediğin an
+      itiraz edebilirsin.</li>
     <li><strong>Hukuki yükümlülük</strong> — mevzuatın açıkça gerektirdiği
       hâllerde.</li>
   </ul>
@@ -195,8 +214,11 @@
   <p>
     Bu aktarımlar, ilgili sağlayıcıların standart sözleşme hükümleri ve veri
     işleme şartları kapsamında gerçekleşir. Yurt dışına aktarım istemiyorsan:
-    giriş yapmadan kullandığında kaydettiklerin cihazından çıkmaz, analitiği de
-    <em>Profil → Gizlilik</em>'ten kapatabilirsin.
+    giriş yapmadan kullandığında arşivin hiçbir yere eşitlenmez; analitiği ve
+    çökme raporlarını da <em>Profil → Gizlilik</em>'ten kapatabilirsin. Cihaz
+    içi yapay zekâsı olmayan cihazlarda kategorilendirme için buluta gönderilen
+    açıklama metni (<em>Yapay zekâ ile işleme</em> bölümüne bak) bunun tek
+    istisnasıdır.
   </p>
 
   <h2>Güvenlik</h2>
