@@ -29,7 +29,7 @@
   <span class="lang-switch"><a href="privacy.html">Türkçe sürüm →</a></span>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 11 November 2026</p>
+  <p class="updated">Last updated: 27 November 2026</p>
 
   <p>
     Sift is an iOS app that saves the content you come across on Instagram and X,
@@ -119,6 +119,14 @@
     running the app; it <strong>does not identify you</strong>.
   </p>
 
+  <p>
+    At launch and when you return to it, the app also downloads a small set of
+    settings from Firebase Remote Config — for example the minimum supported app
+    version and the free version's limits. This request carries a Firebase
+    installation id, not your account or anything you save, and it is made even
+    when usage analytics is off, because the app needs those settings to work.
+  </p>
+
   <h3>Usage analytics</h3>
   <p>
     We use Google Firebase Analytics to measure which screens get used and which
@@ -152,11 +160,24 @@
 
   <h3>Purchase state</h3>
   <p>
-    The app includes RevenueCat's SDK for paid features we intend to offer
-    later. Nothing is for sale in this version and the app never starts a
-    purchase; the SDK only generates an anonymous user id on first launch and
-    can ask whether the device's Apple Account already holds a Sift purchase.
-    That id is not associated with your name, your email, or anything you save.
+    Sift Pro is sold through the Apple App Store; <strong>Apple handles the
+    payment</strong> and we never see your card or payment details. Purchases are
+    verified and the subscription status is managed by <strong>RevenueCat</strong>.
+    RevenueCat receives:
+  </p>
+  <ul>
+    <li>an app user id — a random anonymous id, or, once you sign in, your
+      account's user id, so that Pro follows your account across devices;</li>
+    <li>your Apple Account's Sift purchases: which product, when it started,
+      renews or ends, whether it is a free trial, and the storefront's country
+      and currency;</li>
+    <li>only while usage analytics is on, the Firebase app instance id described
+      above, so that trial starts, renewals and cancellations can be counted in
+      our analytics alongside app usage.</li>
+  </ul>
+  <p>
+    RevenueCat never sees anything you save, and nothing about your purchases is
+    used for advertising.
   </p>
 
   <h2>How we use the data</h2>
@@ -281,8 +302,8 @@
     <li><strong>Google Firebase</strong> — authentication, storage, analytics
       and (when needed) cloud AI.</li>
     <li><strong>Apple</strong> — Sign in with Apple.</li>
-    <li><strong>RevenueCat</strong> — managing purchase state for paid features
-      we intend to offer later. It never sees anything you save.</li>
+    <li><strong>RevenueCat</strong> — verifying Sift Pro purchases and managing
+      subscription status. It never sees anything you save.</li>
   </ul>
   <p>
     We share your data with no one else. Where a legal obligation arises, we
@@ -294,6 +315,13 @@
     Saved content is kept until you delete it or close your account. Content
     you delete in the app is archived first; deleting your account removes
     everything permanently.
+  </p>
+
+  <p>
+    Purchase records are kept by Apple and by RevenueCat for as long as billing,
+    tax and fraud-prevention rules require. When you delete your account, we also
+    delete the RevenueCat customer record tied to it within 30 days; your
+    purchase history in your Apple Account stays with Apple.
   </p>
 
   <h2 id="deletion">Your rights and how to delete your data</h2>

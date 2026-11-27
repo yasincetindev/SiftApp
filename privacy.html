@@ -29,7 +29,7 @@
   <span class="lang-switch"><a href="privacy.en.html">English version →</a></span>
 
   <h1>Gizlilik Politikası</h1>
-  <p class="updated">Son güncelleme: 11 Kasım 2026</p>
+  <p class="updated">Son güncelleme: 27 Kasım 2026</p>
 
   <p>
     Sift, Instagram'da ve X'te denk geldiğin içerikleri kaydeden, düzenleyen ve sana
@@ -123,6 +123,14 @@
     <strong>seni kimliklendirmez</strong>.
   </p>
 
+  <p>
+    Uygulama açılırken ve ona geri döndüğünde Firebase Remote Config'ten küçük bir
+    ayar listesi de indirir — örneğin desteklenen en düşük uygulama sürümü ve
+    ücretsiz sürümün sınırları. Bu istek hesabını ya da kaydettiğin hiçbir şeyi
+    değil, bir Firebase kurulum kimliğini taşır; uygulamanın çalışması bu ayarlara
+    bağlı olduğundan kullanım analitiği kapalıyken de yapılır.
+  </p>
+
   <h3>Kullanım analitiği</h3>
   <p>
     Hangi ekranların kullanıldığını ve hangi özelliklere uzanıldığını ölçmek
@@ -157,12 +165,25 @@
 
   <h3>Satın alma durumu</h3>
   <p>
-    Uygulama, ileride sunulacak ücretli özellikler için RevenueCat'in
-    yazılım geliştirme kitini içerir. Bu sürümde satışta bir şey yoktur ve
-    uygulama hiçbir satın alma başlatmaz; kit yalnızca ilk açılışta anonim bir
-    kullanıcı kimliği üretir ve cihazın Apple Hesabı'nda Sift'e ait bir satın
-    alma bulunup bulunmadığını sorabilir. Bu kimlik senin adınla, e-postanla
-    veya kaydettiğin içeriklerle ilişkilendirilmez.
+    Sift Pro, Apple App Store üzerinden satılır; <strong>ödemeyi Apple
+    alır</strong>, kart veya ödeme bilgilerini biz hiçbir zaman görmeyiz. Satın
+    almalar <strong>RevenueCat</strong> tarafından doğrulanır ve abonelik durumu
+    onun tarafından yönetilir. RevenueCat'e şunlar ulaşır:
+  </p>
+  <ul>
+    <li>bir uygulama kullanıcı kimliği — rastgele, anonim bir kimlik ya da giriş
+      yaptıysan hesabının kullanıcı kimliği; böylece Pro hesabınla birlikte
+      cihazlarına taşınır;</li>
+    <li>Apple Hesabı'nın Sift satın almaları: hangi ürün, ne zaman başladığı,
+      yenilendiği veya bittiği, ücretsiz deneme olup olmadığı ve mağazanın ülkesi
+      ile para birimi;</li>
+    <li>yalnızca kullanım analitiği açıkken, yukarıda anlatılan Firebase uygulama
+      örneği kimliği; böylece deneme başlangıçları, yenilemeler ve iptaller
+      analitiğimizde uygulama kullanımıyla birlikte sayılabilir.</li>
+  </ul>
+  <p>
+    RevenueCat kaydettiğin hiçbir içeriği görmez; satın almalarına dair hiçbir
+    bilgi reklam için kullanılmaz.
   </p>
 
   <h2>Verileri ne için kullanıyoruz</h2>
@@ -287,8 +308,8 @@
     <li><strong>Google Firebase</strong> — kimlik doğrulama, veri saklama,
       analitik ve (gerektiğinde) bulut yapay zekâ.</li>
     <li><strong>Apple</strong> — Apple ile giriş için.</li>
-    <li><strong>RevenueCat</strong> — ileride sunulacak ücretli özellikler için
-      satın alma durumunun yönetimi. Kaydettiğin içerikleri görmez.</li>
+    <li><strong>RevenueCat</strong> — Sift Pro satın almalarının doğrulanması ve
+      abonelik durumunun yönetimi. Kaydettiğin içerikleri görmez.</li>
   </ul>
   <p>
     Bunun dışında verilerini üçüncü taraflarla paylaşmıyoruz. Yasal bir
@@ -301,6 +322,13 @@
     Kaydettiğin içerikler, sen silene ya da hesabını kapatana kadar saklanır.
     Uygulama içinde sildiğin içerikler önce arşive taşınır; hesap silme işlemi
     ise tüm verileri kalıcı olarak kaldırır.
+  </p>
+
+  <p>
+    Satın alma kayıtları, faturalandırma, vergi ve dolandırıcılığı önleme
+    kurallarının gerektirdiği süre boyunca Apple ve RevenueCat tarafından
+    saklanır. Hesabını sildiğinde, ona bağlı RevenueCat müşteri kaydını da 30 gün
+    içinde sileriz; Apple Hesabı'ndaki satın alma geçmişin Apple'da kalır.
   </p>
 
   <h2 id="silme">Haklarınız ve verilerinizi silme</h2>
